@@ -1,6 +1,7 @@
 <!doctype html>
 <html lang="en" dir="ltr">
 <head>
+<meta name="color-scheme" content="light">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Meira — gets you there on time</title>
@@ -18,21 +19,21 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#FFFDF5">
+<meta name="theme-color" content="#FCF7EC">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Fredoka:wght@500;600&family=Nunito:wght@400;600;700;800&family=Rubik:wght@400;500;700;800&family=Varela+Round&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Rubik:wght@400;500;600;700;800&display=swap">
 <link rel="stylesheet" href="../style.css">
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <defs>
     <symbol id="coin" viewBox="0 0 40 40">
-      <circle cx="20" cy="20" r="19" fill="#6C63FF"/>
-      <circle cx="20" cy="20" r="14.5" fill="none" stroke="#FFD166" stroke-width="2.5"/>
-      <path d="M20 11.5V20h7" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-      <circle cx="20" cy="20" r="2" fill="#FFD166"/>
+      <defs><linearGradient id="cg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FBE08C"/><stop offset="1" stop-color="#F6CF67"/></linearGradient></defs>
+      <rect x="1" y="1" width="38" height="38" rx="11" fill="url(#cg)"/>
+      <circle cx="20" cy="20" r="12" fill="none" stroke="#FFFFFF" stroke-width="2.4"/>
+      <path d="M18.6 13.5V21.4H25" fill="none" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
     </symbol>
     <symbol id="dl" viewBox="0 0 24 24">
       <path d="M12 4v11M7 10l5 5 5-5M5 20h14" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
@@ -89,28 +90,30 @@
     </div>
 
     <div class="phone-stage">
-      <div class="phone" role="img" aria-label="Meira on a phone: an interview at 10:00 in Ra'anana, worked backwards to a 07:10 wake-up alarm.">
-        <div class="screen">
-          <div class="statusbar"><span class="t">07:10</span><span>Tue</span></div>
+      <div class="phone" id="app-phone" role="img" aria-label="Meira on a phone: an interview at 10:00 in Ra'anana, worked backwards to a 07:10 wake-up alarm.">
+        <div class="screen app">
+          <div class="statusbar"><span class="t">07:10</span><span>▂▄▆ ◔</span></div>
           <div class="notif">
             <svg class="coin" aria-hidden="true"><use href="#coin"/></svg>
             <div><b>Meira · now</b>⏰ Wake up! Interview at 10:00 in Ra'anana</div>
           </div>
-          <div class="day-head"><h3>Interview day</h3><span>counted from 10:00</span></div>
-          <ol class="chain">
-            <li class="step" data-k="wake"><span class="t">07:10</span><i class="pin"></i><span class="what">Wake-up alarm<small>set on your phone</small></span></li>
-            <li class="step"><span class="t">07:18</span><i class="pin"></i><span class="what">Review your notes<small>25 min, before the rush</small></span></li>
-            <li class="step"><span class="t">07:43</span><i class="pin"></i><span class="what">Get ready<small>45 min, learned from you</small></span></li>
-            <li class="step" data-k="leave"><span class="t">08:28</span><i class="pin"></i><span class="what">Leave home<small>8 min walk to the stop</small></span></li>
-            <li class="step"><span class="t">08:36</span><i class="pin"></i><span class="what">Bus 29<small>arrives 09:44</small></span></li>
-            <li class="step" data-k="event"><span class="t">10:00</span><i class="pin"></i><span class="what">Job interview<small>Ra'anana</small></span></li>
+          <div class="ah"><h3>Today <small>▾</small></h3><p>Tue 13 Oct · 4 left</p></div>
+          <div class="week" aria-hidden="true"><span class="wd past"><i>S</i><b class="t">11</b></span><span class="wd past"><i>M</i><b class="t">12</b></span><span class="wd sel"><i>T</i><b class="t">13</b></span><span class="wd"><i>W</i><b class="t">14</b></span><span class="wd"><i>T</i><b class="t">15</b></span><span class="wd"><i>F</i><b class="t">16</b></span><span class="wd"><i>S</i><b class="t">17</b></span></div>
+          <ol class="rail">
+            <li class="r r-wake"><span class="t">07:10</span><i class="ico">⏰</i><div><b>Wake up</b><small>45 min to get ready, then leave at 08:28</small></div></li>
+            <li class="r"><span class="t">07:18</span><i class="dotp"></i><div class="card"><b>Review your notes</b><small>25 min · before the rush</small></div></li>
+            <li class="r r-leg"><span class="t"></span><i class="ico">🚌</i><div><span class="chip">🚪 Leave 08:28 · 🚌 Bus 29</span> <small class="arr">arrive 09:44</small></div></li>
+            <li class="r r-ev"><span class="t">10:00</span><i class="dotp"></i><div class="card hot"><span class="cat">🎯</span><b>Job interview</b><small>Ra'anana · 8 min walk from the stop</small><span class="ok">On time ✓</span></div></li>
+            <li class="r"><span class="t"></span><i class="dotp ghost"></i><div class="free"><i>＋</i><b>Free 11:00–13:30</b><small>2h 30m</small></div></li>
           </ol>
-          <div class="backlabel">
-            <svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M7 12V2M3 6l4-4 4 4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            Meira counts backwards from the meeting
-          </div>
+          <nav class="tabbar" aria-hidden="true">
+            <span class="on"><i>☀️</i>Today</span><span><i>🗺️</i>Trips</span>
+            <span class="talk"><em>🎙️</em><u></u><em>💬</em></span>
+            <span><i>☑️</i>Tasks</span><span><i>☰</i>Menu</span>
+          </nav>
         </div>
       </div>
+      <p class="try-hint">👆 Tap around. It's a sample day, in the real app's screens.</p>
     </div>
   </header>
 </div>
@@ -269,5 +272,6 @@
   </div>
 </dialog>
 <script src="../app.js"></script>
+<script src="../phone.js"></script>
 </body>
 </html>

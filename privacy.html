@@ -10,7 +10,7 @@
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Fredoka:wght@500;600&family=Nunito:wght@400;600;700;800&family=Rubik:wght@400;500;700;800&family=Varela+Round&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Rubik:wght@400;500;600;700;800&display=swap">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -41,7 +41,7 @@
       <tr><td>שם וכתובת מייל</td><td>כניסה עם Google, ושמירה שהמידע שלכם נשאר שלכם</td><td>Supabase (אימות משתמשים)</td></tr>
       <tr><td>משימות, לו״ז, הערות, שגרות והעדפות</td><td>זה המוצר עצמו</td><td>Supabase והשרת שלנו</td></tr>
       <tr><td>אירועי יומן</td><td>נקראים בטלפון מ-Google Calendar, מיומני הטלפון ומ-Outlook אם חיברתם אותו. אירוע הופך למשימה כדי שמאירה תתכנן סביבו. מאירה מוסיפה אירוע ליומן Google רק כשאתם מאשרים</td><td>Supabase והשרת שלנו (כמשימות)</td></tr>
-      <tr><td>מיקום (מדויק, רק כשהאפליקציה בשימוש)</td><td>זמני נסיעה, מתי לצאת, ובדיקה שהגעתם</td><td>השרת שלנו. נקודת המוצא והיעד נשלחות ל-Google Maps לחישוב מסלול</td></tr>
+      <tr><td>מיקום (מדויק, כשהאפליקציה פתוחה)</td><td>זמני נסיעה, מתי לצאת, ובדיקה שהגעתם</td><td>השרת שלנו. נקודת המוצא והיעד נשלחות ל-Google Maps לחישוב מסלול</td></tr>
       <tr><td>כתובת הבית ומקומות ששמרתם</td><td>כדי שהמסלולים יתחילו מהמקום הנכון</td><td>Supabase והשרת שלנו</td></tr>
       <tr><td>הקלטות קול</td><td>רק בזמן הכתבה, כדי להפוך דיבור לטקסט</td><td>מומרות בטלפון, או בשרת שלנו דרך שירות התמלול של Groq. ההקלטה לא נשמרת</td></tr>
       <tr><td>אנשי קשר (קריאה בלבד)</td><td>כדי לצרף אדם למשימה. מאירה לא משנה את אנשי הקשר</td><td>נשארים בטלפון, אלא אם צירפתם איש קשר למשימה</td></tr>
@@ -52,7 +52,7 @@
       <tr><td>מייל שהשארתם באתר</td><td>כדי לצרף אתכם לבטא ולעדכן על מאירה</td><td>Supabase</td></tr>
     </tbody>
   </table>
-  <div class="box"><b>מאירה לא עוקבת אחרי המיקום שלכם ברקע.</b> האפליקציה לא מבקשת בכלל את הרשאת המיקום ברקע.</div>
+  <div class="box"><b>מיקום ברקע — רק אם הפעלתם "התראות לפי מיקום".</b> אם תפעילו (☰ › התראות), מאירה משתמשת במיקום שלכם ברקע, גם כשהאפליקציה סגורה, כדי: להזכיר לכם כשאתם ליד מקום של משימה פתוחה; להזכיר תזכורות שביקשתם לפי מקום ("כשאגיע לעבודה…"); ולשאול אם אתם עדיין הולכים כששעת היציאה לפגישה עברה ועוד לא יצאתם. כל זה מחושב בטלפון: <b>המיקום ברקע לא נשלח לשרת שלנו או לצד שלישי</b>, ולא נשמרת היסטוריית מיקומים. לא בלילה. אפשר לכבות באותו כרטיס או בהגדרות של אנדרואיד.</div>
   <div class="box"><b>סשני לימוד (חסימת אפליקציות).</b> אם תבחרו להפעיל אותם, מאירה תבקש שתי גישות מיוחדות: <b>גישת שימוש</b>, כדי לדעת איזו אפליקציה פתוחה על המסך, ו<b>הצגה מעל אפליקציות אחרות</b>, כדי להציג את מסך הלמידה מעל אפליקציה חסומה. מאירה מסבירה את זה באפליקציה לפני שהיא שולחת אתכם להגדרות. היא בודקת את האפליקציה שעל המסך רק בזמן סשן שרץ, ובודקת רק אם אפליקציות מהרשימה שלה (כמו וואטסאפ ואינסטגרם) מותקנות. המידע הזה, ומספר הפעמים שעקפתם חסימה, נשמרים מוצפנים בטלפון בלבד, ולא נשלחים לשרת שלנו או לצד שלישי. אפשר לכבות את שתי הגישות בכל רגע בהגדרות של אנדרואיד.</div>
 
   <h2>מה אנחנו לא אוספים</h2>
@@ -128,7 +128,7 @@
       <tr><td>Name and email address</td><td>Sign-in with Google, and keeping your data yours</td><td>Supabase (authentication)</td></tr>
       <tr><td>Tasks, schedule, notes, routines and preferences</td><td>The product itself</td><td>Supabase and our server</td></tr>
       <tr><td>Calendar events</td><td>Read on your phone from Google Calendar, your phone's calendars, and Outlook if you connect it. An event becomes a task so Meira can plan around it. Meira adds an event to your Google Calendar only when you accept one</td><td>Supabase and our server (as tasks)</td></tr>
-      <tr><td>Location (precise, only while the app is in use)</td><td>Travel times, when to leave, and checking you arrived</td><td>Our server. Start and destination are sent to Google Maps to plan the route</td></tr>
+      <tr><td>Location (precise, while the app is open)</td><td>Travel times, when to leave, and checking you arrived</td><td>Our server. Start and destination are sent to Google Maps to plan the route</td></tr>
       <tr><td>Home address and places you save</td><td>So routes start from the right place</td><td>Supabase and our server</td></tr>
       <tr><td>Voice recordings</td><td>Only while you dictate, to turn speech into text</td><td>Converted on your phone, or by our server through Groq's speech-to-text. The recording is not kept</td></tr>
       <tr><td>Contacts (read only)</td><td>So you can attach a person to a task. Meira never changes your contacts</td><td>Stay on your phone unless you attach a contact to a task</td></tr>
@@ -139,7 +139,7 @@
       <tr><td>Email you leave on this website</td><td>To add you to the beta and tell you about Meira</td><td>Supabase</td></tr>
     </tbody>
   </table>
-  <div class="box"><b>Meira does not track your location in the background.</b> The app does not request the background-location permission at all.</div>
+  <div class="box"><b>Location in the background — only if you turn on "Nearby errands".</b> If you turn it on (Profile › Alerts), Meira collects and uses your location in the background, also when the app is closed, to tell you when you are near the place of an open errand that has no fixed hour, to give you reminders you asked for by place ("when I get to work…"), and to ask whether you are still going when the leave time for an appointment has passed and you have not left. All of it is worked out on your phone. Android watches those places on your phone; <b>your location is never sent to our server or to any third party</b>, and is not stored as a history. The errand places are kept on your phone only. It is off until you turn it on, never notifies at night, and you can turn it off at any time in the same card or by removing the location permission in Android Settings.</div>
   <div class="box"><b>Learning sessions (app blocking).</b> If you choose to use them, Meira asks for two special accesses: <b>Usage access</b>, to know which app is on screen, and <b>Display over other apps</b>, to show the learning screen over a blocked app. Meira explains this in the app before sending you to Settings. She checks the app on screen only while a session is running, and checks only whether apps from her own list (such as WhatsApp and Instagram) are installed. That information, and how many times you got past a block, is kept encrypted on your phone only and is never sent to our server or to any third party. You can turn both accesses off at any time in Android Settings.</div>
 
   <h2>What we do not collect</h2>
